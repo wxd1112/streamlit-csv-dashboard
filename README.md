@@ -33,6 +33,8 @@ streamlit run app.py
 
 托管于 Streamlit Community Cloud，仓库与本应用入口为 `app.py`。
 
+在线地址：https://wxd1112-csv-dashboard.streamlit.app
+
 ## 说明
 
 示例数据由代码内置生成，不含任何真实用户数据；上传的文件仅在当前会话内存中解析，不做持久化存储。
